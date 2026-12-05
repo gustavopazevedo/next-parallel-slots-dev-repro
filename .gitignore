@@ -1,0 +1,9 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+ISSUE.md
+playwright-output*.txt
+AGENTS.md
+pnpm-workspace.yaml
+pnpm-lock.yaml
